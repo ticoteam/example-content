@@ -1,9 +1,9 @@
-name: content                    # the slug: matches the repository emp-content and the label owner:content
+name: content                    # the slug: matches the repository bot-content and the label owner:content
 display_name: "Content"
 labels: [owner:content]
 reads: []                        # other bot repositories this one may clone read-only
 
-# Runtime and model are left to your install (hub registry defaults apply). Override here only if
+# Runtime and model are left to your install (your team's provider choice in Settings > Computers applies). Override here only if
 # this bot needs something different:
 # runtime: <your runtime>
 # model: <your model>
@@ -14,14 +14,14 @@ max_run_minutes: 60
 outbound_send: false
 
 # Start with none. Add a monthly planning routine once you have read a couple of months of hand-run plans:
-# schedules:
+# routines:
 #   - id: monthly-plan
 #     title: Plan next month's content
 #     cron: "0 9 25 * *"
 #     timezone: America/Los_Angeles   # set to your own timezone
 #     template: playbooks/plan-the-month.md
-schedules: []
+routines: []
 
 # Not listed is not allowed. Public web reading needs no access entry. This bot never needs write
 # access to a channel, a CMS, or a newsletter tool.
-access: []
+tools: []

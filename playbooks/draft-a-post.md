@@ -5,7 +5,7 @@ minutes. The outcome is one finished draft in `reports/`, its short versions, an
 can approve from.
 
 ## 1. Decide it is worth writing
-    hub task show <id>
+    tico task show <id>
 
 It is worth a piece when it answers a question a real reader has, the company can say it truthfully
 and specifically, and it is not what the last two pieces said. If it fails any of those, say so in one
@@ -33,9 +33,9 @@ Run `playbooks/edit-a-draft.md`. If the second read against `knowledge/voice.md`
 rewriting, stop: keep it as internal work and say so. Do not ask a person to rewrite it for you.
 
 ## 5. Hand it over
-Commit, then `hub task update <id> --status done --note`: what the piece says in one line, the folder
+Commit, then `tico task done <id> -m "..." --version N`: what the piece says in one line, the folder
 path, what is still missing, and one line on what you would do once a person approves. When the owner
-wants it out, that is `hub approval request` with the exact text and destination. You never publish.
+wants it out, that is an approval on the task (leave the exact draft and destination on the task and @mention the owner). You never publish.
 
 ## 6. Keep the plan honest
 Move this piece from planned to drafted in `knowledge/plan.md`, and put anything this run taught you

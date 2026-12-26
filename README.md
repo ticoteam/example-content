@@ -1,6 +1,6 @@
 # example-content
 
-An example [Tico](https://tico.team) bot that plans and drafts a company's posts and articles and
+An example [Tico](https://tico.dev) bot that plans and drafts a company's posts and articles and
 hands each one over for a person to publish. It keeps a rolling plan, a list of unwritten ideas, and a
 description of how the company sounds. It never publishes, schedules, posts, or replies anywhere, and
 it never invents a number, quote, or result.
@@ -20,17 +20,17 @@ Examples use a fictional company, Acme Co (`acme.example`). Replace them.
 
 ## Add it to a Tico install
 
-1. Create `<your-org>/emp-content` from this template (`gh repo create --template ticoteam/example-content`).
+1. Create `<your-org>/bot-content` from this template (`gh repo create --template ticoteam/example-content`).
 2. Write `knowledge/voice.md` and `knowledge/company.md` for real. The bot is only as good as these.
-3. Ask BotOps to set up a content bot from that repository. It registers the bot and runs
-   `hub bot check content`. The bot stays `planned` until you activate it.
+3. Ask Agent Ops to set up a content bot from that repository. It registers the bot and runs
+   `tico bot check content`. The bot stays `planned` until you activate it.
 
 ## Customize
 
 - `knowledge/voice.md`: how you sound, with three real sentences you would and would not write.
 - `knowledge/plan.md` and `knowledge/ideas.md`: what is planned and what is waiting.
 - `playbooks/`: add a playbook per format (a newsletter, a changelog post) as you use them.
-- `employee.yaml`: runtime and model (your install chooses), and an optional weekly planning routine.
+- `bot.yaml`: runtime and model (your install chooses), and an optional weekly planning routine.
 
 ## Contributing
 
